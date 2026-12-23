@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Зерно — затишна кав'ярня</title>
+  <meta name="description" content="Кав'ярня «Зерно»: свіжообсмажена кава, десерти та бронювання столика.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%236f4330'/%3E%3Cpath d='M19 6c-8 6 2 12-6 20' stroke='%23f8f1e7' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">До вмісту</a>
+
+  <header class="header">
+    <div class="wrap header__row">
+      <a class="logo" href="#top">Зерно</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-label="menuBtn" aria-label="Відкрити меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#menu" data-i18n="navMenu">Меню</a>
+        <a href="#promo" data-i18n="navPromo">Акції</a>
+        <a href="#about" data-i18n="navAbout">Про нас</a>
+        <a href="#gallery" data-i18n="navGallery">Галерея</a>
+        <a href="#reviews" data-i18n="navReviews">Відгуки</a>
+        <a href="#contacts" data-i18n="navContacts">Контакти</a>
+        <div class="lang">
+          <button class="lang__toggle" type="button" aria-expanded="false" aria-controls="lang-list" title="Мова / Language">
+            <span class="lang__current"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#0057b7" d="M0 0h60v20H0z"/><path fill="#ffd700" d="M0 20h60v20H0z"/></svg><span>Українська</span></span>
+            <span class="lang__arrow" aria-hidden="true"></span>
+          </button>
+          <ul class="lang__list" id="lang-list" hidden>
+              <li><button type="button" data-lang="uk" lang="uk" aria-pressed="true"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#0057b7" d="M0 0h60v20H0z"/><path fill="#ffd700" d="M0 20h60v20H0z"/></svg><span>Українська</span></button></li>
+              <li><button type="button" data-lang="en" lang="en" aria-pressed="false"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#c8102e" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/></svg><span>English</span></button></li>
+              <li><button type="button" data-lang="ru" lang="ru" aria-pressed="false"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0039a6" d="M0 13.3h60v13.4H0z"/><path fill="#d52b1e" d="M0 26.7h60V40H0z"/></svg><span>Русский</span></button></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="kicker" data-i18n="heroKicker">Кав'ярня у вашому місті</p>
+          <h1 data-i18n="heroTitle">Тепла кава для повільного ранку</h1>
+          <p class="lead" data-i18n="heroText">Обсмажуємо зерно невеликими партіями, печемо десерти щодня та завжди маємо для вас місце біля вікна.</p>
+          <div class="actions">
+            <a class="btn" href="#menu" data-i18n="heroMenu">Переглянути меню</a>
+            <a class="btn btn--ghost" href="#booking" data-i18n="heroBook">Забронювати столик</a>
+          </div>
+        </div>
+        <img class="photo photo--hero" src="https://images.unsplash.com/photo-1593443320739-77f74939d0da?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=900&amp;h=900&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bGF0dGUlMjBhcnQlMjBjdXB8ZW58MHx8fHwxNzk4MDQ3NjUyfDI&amp;ixlib=rb-4.1.0" width="900" height="900" alt="Чашка лате з малюнком на дерев'яному столі" data-i18n-alt="alt_hero">
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="wrap">
+        <h2 data-i18n="menuTitle">Меню</h2>
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" id="tab-coffee" aria-controls="p-coffee" aria-selected="true" data-i18n="tabCoffee">Кава</button>
+          <button type="button" role="tab" id="tab-tea" aria-controls="p-tea" aria-selected="false" tabindex="-1" data-i18n="tabTea">Чай та інше</button>
+          <button type="button" role="tab" id="tab-sweet" aria-controls="p-sweet" aria-selected="false" tabindex="-1" data-i18n="tabSweet">Десерти</button>
+        </div>
+
+        <ul class="menu" id="p-coffee" role="tabpanel" aria-labelledby="tab-coffee">
+          <li><span data-i18n="espresso">Еспресо</span><b>45 ₴</b></li>
+          <li><span data-i18n="americano">Американо</span><b>50 ₴</b></li>
+          <li><span data-i18n="cappuccino">Капучино</span><b>70 ₴</b></li>
+          <li><span data-i18n="latte">Лате</span><b>75 ₴</b></li>
+          <li><span data-i18n="flat">Флет вайт</span><b>80 ₴</b></li>
+          <li><span data-i18n="raf">Раф ванільний</span><b>95 ₴</b></li>
+        </ul>
+        <ul class="menu" id="p-tea" role="tabpanel" aria-labelledby="tab-tea" hidden>
+          <li><span data-i18n="blackTea">Чорний чай з чебрецем</span><b>55 ₴</b></li>
+          <li><span data-i18n="greenTea">Зелений чай з жасмином</span><b>55 ₴</b></li>
+          <li><span data-i18n="seaTea">Обліпиховий чай</span><b>80 ₴</b></li>
+          <li><span data-i18n="cocoa">Какао з маршмелоу</span><b>75 ₴</b></li>
+          <li><span data-i18n="lemonade">Домашній лимонад</span><b>70 ₴</b></li>
+        </ul>
+        <ul class="menu" id="p-sweet" role="tabpanel" aria-labelledby="tab-sweet" hidden>
+          <li><span data-i18n="croissant">Круасан з маслом</span><b>65 ₴</b></li>
+          <li><span data-i18n="cheesecake">Чизкейк</span><b>110 ₴</b></li>
+          <li><span data-i18n="honey">Медовик</span><b>95 ₴</b></li>
+          <li><span data-i18n="bun">Булочка з корицею</span><b>60 ₴</b></li>
+          <li><span data-i18n="cookie">Вівсяне печиво</span><b>35 ₴</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="promo">
+      <div class="wrap">
+        <h2 data-i18n="promoTitle">Акції</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="tag" data-i18n="p1Tag">Щодня до 11:00</p>
+            <h3 data-i18n="p1Title">Ранкове комбо</h3>
+            <p data-i18n="p1Text">Капучино та круасан за 115 ₴ замість 135 ₴.</p>
+          </article>
+          <article class="card">
+            <p class="tag" data-i18n="p2Tag">Постійно</p>
+            <h3 data-i18n="p2Title">Шоста кава в подарунок</h3>
+            <p data-i18n="p2Text">Збирайте відмітки на картці гостя.</p>
+          </article>
+          <article class="card">
+            <p class="tag" data-i18n="p3Tag">Після 19:00</p>
+            <h3 data-i18n="p3Title">Десерти −30%</h3>
+            <p data-i18n="p3Text">На всю денну випічку, поки вона є.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap split">
+        <img class="photo" src="https://images.unsplash.com/photo-1551887196-72e32bfc7bf3?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=900&amp;h=675&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8Y296eSUyMGNvZmZlZSUyMHNob3AlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk4MDQ3NjUyfDI&amp;ixlib=rb-4.1.0" width="900" height="675" alt="Барна стійка з дерев'яними полицями та рослинами" data-i18n-alt="alt_about" loading="lazy">
+        <div>
+          <h2 data-i18n="aboutTitle">Про нас</h2>
+          <p data-i18n="aboutText1">«Зерно» — невелика кав'ярня, де нікуди не треба поспішати. Ми самі обираємо каву та варимо її так, як любимо пити самі.</p>
+          <p data-i18n="aboutText2">Тут можна попрацювати, зустрітися з друзями або просто перечекати дощ із чашкою какао.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="gallery">
+      <div class="wrap">
+        <h2 data-i18n="galleryTitle">Галерея</h2>
+        <div class="gallery">
+          <figure><img class="photo" src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=600&amp;h=600&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y296eSUyMGNvZmZlZSUyMHNob3AlMjBpbnRlcmlvcnxlbnwwfDB8fHwxNzk4MDQ3NjUyfDI&amp;ixlib=rb-4.1.0" width="600" height="600" alt="Зала кав'ярні з дерев'яними столами та рослинами" data-i18n-alt="alt_room" loading="lazy"><figcaption data-i18n="g1">Затишна зала</figcaption></figure>
+          <figure><img class="photo" src="https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=600&amp;h=600&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8bGF0dGUlMjBhcnQlMjBjdXB8ZW58MHx8fHwxNzk4MDQ3NjUyfDI&amp;ixlib=rb-4.1.0" width="600" height="600" alt="Кава з лате-артом на блюдці" data-i18n-alt="alt_cup" loading="lazy"><figcaption data-i18n="g2">Кава</figcaption></figure>
+          <figure><img class="photo" src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=600&amp;h=600&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8Y3JvaXNzYW50JTIwYW5kJTIwY2FrZSUyMGNhZmV8ZW58MHx8fHwxNzk4MDQ3NjUyfDI&amp;ixlib=rb-4.1.0" width="600" height="600" alt="Круасани на таці" data-i18n-alt="alt_sweet" loading="lazy"><figcaption data-i18n="g3">Свіжі десерти</figcaption></figure>
+          <figure><img class="photo" src="https://images.unsplash.com/photo-1607681034540-2c46cc71896d?crop=entropy&amp;cs=tinysrgb&amp;fit=crop&amp;fm=jpg&amp;q=75&amp;w=600&amp;h=600&amp;ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8cm9hc3RlZCUyMGNvZmZlZSUyMGJlYW5zfGVufDB8fHx8MTc5ODA0NzY1Mnwy&amp;ixlib=rb-4.1.0" width="600" height="600" alt="Обсмажування кавових зерен" data-i18n-alt="alt_beans" loading="lazy"><figcaption data-i18n="g4">Зерно власного обсмаження</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <h2 data-i18n="reviewsTitle">Відгуки</h2>
+        <p class="note" data-i18n="reviewsNote">Приклади відгуків для демонстрації.</p>
+        <div class="cards">
+          <blockquote class="card"><p data-i18n="r1">«Найсмачніший капучино в районі, і завжди привітно».</p><footer data-i18n="r1Name">Олена</footer></blockquote>
+          <blockquote class="card"><p data-i18n="r2">«Люблю тут працювати: тихо, є розетки та смачний чай».</p><footer data-i18n="r2Name">Андрій</footer></blockquote>
+          <blockquote class="card"><p data-i18n="r3">«Медовик як удома. Беремо з собою щовихідних».</p><footer data-i18n="r3Name">Марія</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="booking">
+      <div class="wrap split">
+        <div>
+          <h2 data-i18n="bookTitle">Забронювати столик</h2>
+          <p data-i18n="bookText">Залиште заявку, і ми зателефонуємо, щоб підтвердити бронь.</p>
+        </div>
+        <form class="form" id="booking-form">
+          <label><span data-i18n="fName">Ім'я</span><input name="name" autocomplete="name" required maxlength="60"></label>
+          <label><span data-i18n="fPhone">Телефон</span><input name="phone" type="tel" autocomplete="tel" required placeholder="+380 00 000 00 00"></label>
+          <label><span data-i18n="fDate">Дата</span><input name="date" type="date" required></label>
+          <label><span data-i18n="fTime">Час</span><input name="time" type="time" required min="08:00" max="20:00"><small data-i18n="timeHint">з 08:00 до 20:00</small></label>
+          <label class="form__full"><span data-i18n="fGuests">Кількість гостей</span><input name="guests" type="number" required min="1" max="12" value="2"></label>
+          <input class="form__trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form__note form__full" data-i18n="fDemo">Це демо: заявка надійде автору сайту. Не вводьте справжній номер.</p>
+          <button class="btn form__full" type="submit" data-i18n="fSend">Надіслати заявку</button>
+          <p class="form__status form__full" role="status" hidden data-i18n="fOk">Дякуємо! Заявку надіслано.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="wrap">
+        <h2 data-i18n="contactsTitle">Контакти</h2>
+        <div class="cards">
+          <div class="card"><h3 data-i18n="cAddress">Адреса</h3><p data-i18n="cAddressText">вул. Прикладна, 1</p></div>
+          <div class="card"><h3 data-i18n="cHours">Години роботи</h3><p data-i18n="cHoursText">Щодня, 08:00–21:00</p></div>
+          <div class="card"><h3 data-i18n="cPhone">Телефон</h3><p>+380 00 000 00 00</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p data-i18n="footer">«Зерно» — демонстраційний сайт. Назва, ціни та контакти вигадані.</p>
+      <p class="credits"><span data-i18n="credits">Фото:</span> <a href="https://unsplash.com/@tabithaturnervisuals?utm_source=zerno_demo&amp;utm_medium=referral">tabitha turner</a>, <a href="https://unsplash.com/@louishansel?utm_source=zerno_demo&amp;utm_medium=referral">Louis Hansel</a>, <a href="https://unsplash.com/@pinchebesu?utm_source=zerno_demo&amp;utm_medium=referral">Ruben Ramirez</a>, <a href="https://unsplash.com/@unidentifieduser?utm_source=zerno_demo&amp;utm_medium=referral">nameless 3791</a>, <a href="https://unsplash.com/@kjrai?utm_source=zerno_demo&amp;utm_medium=referral">Kavita Joshi Rai</a>, <a href="https://unsplash.com/@timmossholder?utm_source=zerno_demo&amp;utm_medium=referral">Tim Mossholder</a> — <a href="https://unsplash.com/?utm_source=zerno_demo&amp;utm_medium=referral">Unsplash</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

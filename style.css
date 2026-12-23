@@ -106,7 +106,7 @@ button { cursor: pointer; }
   .burger { display: block; }
   .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: 16px; background: var(--bg); border-bottom: 1px solid var(--bg-alt); max-height: calc(100vh - 70px); overflow-y: auto; }
   .nav.is-open { display: flex; }
-  .lang { display: flex; flex-direction: column; align-items: center; }
+  .lang { display: flex; flex-direction: column; align-items: flex-end; align-self: flex-end; }
   .lang__list { position: static; margin-top: 6px; }
   .gallery { grid-template-columns: 1fr 1fr; }
 }
